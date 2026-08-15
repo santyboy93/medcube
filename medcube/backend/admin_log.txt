@@ -1,0 +1,8 @@
+INFO:     127.0.0.1:58398 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58398 - "GET /api/admin/dashboard HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:57105 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57105 - "GET /api/admin/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57105 - "POST /api/admin/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57105 - "POST /api/admin/products HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:57110 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57110 - "POST /api/admin/products HTTP/1.1" 200 OK
